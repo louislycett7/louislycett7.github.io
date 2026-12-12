@@ -1,0 +1,439 @@
+:root {
+  color-scheme: light;
+  font-family: "Century Gothic", "Trebuchet MS", Arial, sans-serif;
+  color: #111;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.site-header {
+  padding-bottom: 0;
+}
+
+.logo-link {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.site-logo {
+  display: block;
+  width: clamp(14rem, 25vw, 22.375rem);
+  max-width: 100%;
+  height: auto;
+}
+
+.site-nav {
+  min-height: clamp(2.5rem, 3.8vw, 3.75rem);
+  padding: 0.4rem clamp(0.65rem, 1.2vw, 1.5rem);
+  border-radius: 0.55rem;
+  background: #3f7fb7;
+  line-height: 0;
+}
+
+.nav-links {
+  column-gap: clamp(0.35rem, 1.7vw, 1.8rem);
+  row-gap: 0.5rem;
+}
+
+.site-nav a {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  text-decoration: none;
+}
+
+.nav-image {
+  display: block;
+  width: auto;
+  height: clamp(1rem, 2.1vw, 2.25rem);
+}
+
+.site-nav a:hover .nav-image {
+  opacity: 0.75;
+}
+
+.site-nav a[aria-current="page"] .nav-image {
+  filter: brightness(0);
+}
+
+.home-page .logo-link {
+  transform: translateY(-0.25rem);
+}
+
+.home-page .nav-links > a {
+  flex: 0 0 auto;
+}
+
+.home-page .site-nav a[href="projects.html"] .nav-image {
+  height: calc(clamp(1rem, 2.1vw, 2.25rem) * 1.2);
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: none !important;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.page-layout {
+  margin: clamp(1.5rem, 3vw, 3.25rem) 0 4rem;
+}
+
+.image-placeholder {
+  aspect-ratio: 1.09;
+  background: #d9d9d9;
+}
+
+.home-page .image-placeholder {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  height: auto;
+  aspect-ratio: auto;
+  margin-inline: auto;
+}
+
+.content-placeholder {
+  min-height: clamp(22rem, 43vw, 40rem);
+  background: #d9d9d9;
+}
+
+.home-page .content-placeholder {
+  padding: clamp(1rem, 2vw, 2rem);
+  container-type: inline-size;
+}
+
+.home-page .content-placeholder p {
+  margin-bottom: 0;
+  font-family: "Century Gothic", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(1.25rem, 6cqi, 2.5rem);
+  line-height: 1.4;
+}
+
+a:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 4px;
+}
+
+@media (max-width: 767.98px) {
+  .home-page .site-nav {
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start !important;
+    row-gap: 0.75rem;
+    padding-top: 0.75rem;
+  }
+
+  .image-placeholder {
+    aspect-ratio: 1.2;
+  }
+
+  .content-placeholder {
+    min-height: 20rem;
+  }
+}
+
+.about-page {
+  display: flex;
+  flex-direction: column;
+  background: #fffbfb;
+}
+
+.about-page .site-nav {
+  background: #a71d31;
+}
+
+.about-page .logo-link {
+  transform: translateY(-0.25rem);
+}
+
+.about-page .nav-links > a {
+  flex: 0 0 auto;
+}
+
+.about-page .site-nav a[href="projects.html"] .nav-image {
+  height: calc(clamp(1rem, 2.1vw, 2.25rem) * 1.2);
+}
+
+.about-content {
+  width: min(90%, 1710px);
+  margin: clamp(3rem, 6vw, 7.5rem) auto 4rem;
+}
+
+.about-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(1.5rem, 3vw, 3.5rem);
+}
+
+.about-info-graphic,
+.about-experience-copy {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.about-experience-title {
+  display: block;
+  width: min(100%, 260px);
+  height: auto;
+  margin-bottom: clamp(1rem, 1.6vw, 2rem);
+}
+
+.about-footer {
+  margin-top: auto;
+}
+
+.about-stripes {
+  display: grid;
+  width: 234px;
+  max-width: 100%;
+  gap: 5px;
+}
+
+.about-stripes span {
+  height: 13px;
+}
+
+.about-stripes span:nth-child(1) {
+  background: #ff9933;
+}
+
+.about-stripes span:nth-child(2) {
+  background: #35a7ff;
+}
+
+.about-stripes span:nth-child(3) {
+  background: #38618c;
+}
+
+.about-stripes span:nth-child(4) {
+  background: #a71d31;
+}
+
+@media (min-width: 1200px) {
+  .about-experience {
+    padding-top: clamp(2.5rem, 4.4vw, 5.25rem);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-info {
+    gap: 1.75rem;
+  }
+
+  .about-experience {
+    padding-top: 0;
+  }
+}
+
+.projects-page {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+}
+
+.projects-logo-link {
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  width: clamp(14rem, 25vw, 22.375rem);
+  height: auto;
+  aspect-ratio: 358 / 59;
+  transform: translateY(-0.25rem);
+}
+
+.projects-logo-backdrop {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  z-index: 0;
+  width: 100.56%;
+  height: 105.08%;
+  max-width: none;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.projects-logo-wordmark {
+  position: relative;
+  z-index: 1;
+  width: 94.972%;
+}
+
+.projects-page .site-nav {
+  margin-top: 6px;
+  background: #00af54;
+}
+
+.projects-page .nav-links > a {
+  flex: 0 0 auto;
+}
+
+.projects-page .site-nav a[href="projects.html"] .nav-image {
+  height: calc(clamp(1rem, 2.1vw, 2.25rem) * 1.2);
+}
+
+.projects-page .site-nav a[aria-current="page"] .nav-image {
+  filter: none;
+}
+
+@media (max-width: 767.98px) {
+  .projects-page .site-nav {
+    flex-wrap: wrap;
+  }
+}
+
+.projects-gallery {
+  margin-top: 2.5rem;
+  margin-bottom: 4rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2.45vw, 2.9375rem);
+  row-gap: clamp(2rem, 3vw, 3.625rem);
+  width: min(100%, 1733px);
+  margin-inline: auto;
+}
+
+.project-card {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 1.125rem;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.project-thumbnail {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: clamp(1rem, 1.4vw, 1.6875rem);
+  background: #d9d9d9;
+  object-fit: cover;
+}
+
+.project-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(2.5rem, 2.8vw, 3.25rem);
+  margin: 0;
+  padding: 0.35rem 0.5rem;
+  background: #d9d9d9;
+  color: #000;
+  font-family: "Century Gothic", "Trebuchet MS", Arial, sans-serif;
+  font-size: clamp(0.875rem, 6cqi, 1.25rem);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1199.98px) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1rem;
+    row-gap: 2rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+    width: min(100%, 24rem);
+  }
+}
+
+.contact-page {
+  min-height: 100vh;
+  background: #fff;
+  color: #0a0a0a;
+}
+
+.contact-logo-link {
+  flex-direction: column;
+  align-items: flex-start;
+  width: clamp(14rem, 25vw, 22.375rem);
+  height: auto;
+  aspect-ratio: 358 / 59;
+  transform: translateY(-0.25rem);
+}
+
+.contact-logo-wordmark {
+  width: 94.972%;
+  max-width: none;
+}
+
+.contact-logo-underline {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin-top: 2.01%;
+}
+
+.contact-page .site-nav {
+  margin-top: 6px;
+  background: #0a0a0a;
+}
+
+.contact-page .nav-links > a {
+  flex: 0 0 auto;
+}
+
+.contact-page .site-nav a[href="projects.html"] .nav-image {
+  height: calc(clamp(1rem, 2.1vw, 2.25rem) * 1.2);
+  aspect-ratio: 169 / 36;
+}
+
+.contact-page .site-nav a[aria-current="page"] .nav-image {
+  filter: none;
+}
+
+.contact-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1.25rem, 2.4vw, 2rem);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: #0a0a0a;
+}
+
+.contact-graphic {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767.98px) {
+  .contact-page .site-nav {
+    flex-wrap: wrap;
+  }
+}
